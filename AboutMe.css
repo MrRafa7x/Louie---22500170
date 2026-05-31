@@ -1,0 +1,466 @@
+*{
+    padding: 0;
+    margin: 0;
+    transition: 0.5s;
+}
+
+/* Barra fixada */
+.sitelogo{
+    font-size: 24px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 1.5em;
+    font-family: "Poppins", Arial, sans-serif;
+    line-height: 1.5;
+
+    a{
+        display: inline-block;
+        text-align: center;
+        text-decoration: none;
+        color: rgba(0, 0, 0, 0.8);
+    }
+}
+
+.imgcircle{
+    display: block;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    cursor: pointer;
+    object-fit: cover;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+
+.fixado{
+    
+    padding-top: 3em;
+    padding-bottom: 40px;
+    padding-left: 3em;
+    padding-right: 3em;
+
+    position: fixed;
+    bottom: 0;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100vh;
+    width: 17%;
+    background-color: #f5f5f5;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-menu{
+    display: block;
+    font-size: 15px;
+    line-height: 1.8;
+    font-weight: 500;
+    color: #000000B3;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-weight: 700;
+    list-style: none;
+    text-align: center;
+}
+
+
+
+.main-menu li{
+    font-size: 16px;
+    margin-bottom: 15px;
+
+    a{
+        text-decoration: none;
+        color: #000000B3;
+    }
+
+    
+}
+
+.Menu-Options a:hover{
+    text-decoration: underline;
+}
+
+#Menu-Atual{
+    color: #000000;
+    text-decoration: underline;
+}
+
+.PraCima{
+    display: absolute;
+    margin-bottom: 260px;
+}
+/* BOTÃO DO EMAIL */
+
+.EmailBox{
+    text-align: center;
+    font-family: "Poppins", Arial, sans-serif;
+
+    margin-bottom: 110px;
+}
+
+.EmailBox h3{
+    font-weight: 600;
+    font-size: 18px;
+    color: #000000CC;
+    margin-bottom: 8px;
+}
+
+.EmailBox input{
+    padding: 15px;
+}
+
+.EmailBox img{
+    position: relative;
+    top: 65%;   
+    left: 75px;
+
+
+}
+/* Principal */
+
+.principal{
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 22%;  /* No inspecionar ele buga, mas no site funciona então é isso ae msm */
+    width: 78%;
+    height: 101.2vh;
+}
+
+.imagemm{
+    width: 740.703px;
+    height: 963px;
+}
+
+.carrossel{
+    z-index: -2;
+}
+/* PHOTOS PROJECTS */
+
+.Projects{
+    display: flex;
+    justify-content: flex-start;
+    width: 59.55%;
+    height: 72px;
+    background-color: #242423;
+
+    position: absolute;
+    left: 22%;
+    top: 81%;
+    z-index: -1;
+
+    padding-top: 81px;
+    padding-bottom: 75px;
+    padding-left: 150px;
+    padding-right: 200px;
+}
+
+.ProjectContainer{
+    display: flex;
+    flex-wrap: wrap;
+
+    h1{
+        height: 72px;
+        font-weight: 400;
+        font-size: 40px;
+        color: #ccb78f;
+        font-family: "Montserrat", Arial, sans-serif;
+
+        span{
+            padding-left: 30px;
+            display: inline-block;
+            font-size: 16px;
+            line-height: 1.8;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.7);
+        }
+    }
+}
+
+.ProjectItem{
+    padding-left: 50px;
+}
+/* Info */
+.TextInfo p{
+        color: #999999;
+        font-size: 18px;
+        font-family: "Montserrat", Arial, sans-serif;
+        font-weight: 500;
+        margin-bottom: 24px;
+        line-height: 2;
+    }
+
+.LouieInformation .BigText{
+    position: absolute;
+    padding-top: 10.5%;
+    font-size: 70px;
+    font-family: "Poppins", Arial, sans-serif;
+    line-height: 1;
+    color: #f5f5f5;
+    z-index: -1;
+}
+
+.LouieInfo{
+    padding-top: 30%;
+    padding-left: 50px;
+    padding-right: 50px;
+    
+    h4{
+        color: #BFBFBF;
+        font-size: 24px;
+        font-family: "Montserrat", Arial, sans-serif;
+        font-weight: 400;
+
+        padding-bottom: 15px;
+        z-index: 2;
+    }
+
+    h3{
+        font-family: "Herr Von Muellerhoff", cursive;
+        line-height: 1.5;
+        color: rgba(0, 0, 0, 0.8);
+        font-weight: 400;
+        font-size: 40px;
+    }
+}
+
+.LouieInfo .PrincipalText{
+    font-size: 40px;
+    font-family: "Poppins", Arial, sans-serif;
+    color: #ccb78f;
+
+    letter-spacing: 1px;
+    height: 100px;
+    span{
+        color: black;
+    }
+}
+
+.SocialMedia{
+    list-style: none;
+
+    li{
+        display: inline-block;
+
+        a{
+            background-color: rgb(249, 249, 249);
+            height: 50px;
+            width: 50px;
+            display: block;
+            border-radius: 50%;
+            position: relative;
+
+            span{
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+
+            }
+        }
+    }
+}
+
+/* INSTAGRAM */
+
+.InstagramSection{
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 22%;  /* No inspecionar ele buga, mas no site funciona então é isso ae msm */
+    padding-top: 100px;
+    width: 78%;
+    
+    h2{
+        font-size: 16px;
+        font-family: "Poppins", Arial, sans-serif;
+        font-weight: 700;
+        letter-spacing: 3px;
+        line-height: 1.5;
+        color: rgba(0, 0, 0, 0.8);
+
+        text-align: center;
+        width: 100%;
+        padding-bottom: 30px;
+    }
+}
+    
+
+    .InstagramGrid{ 
+        top: 20px;
+        right: 5%;
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        width: 1000px;
+        justify-content: flex-start;
+        padding-left: 40%;
+
+        img{
+        height: 200px;
+        width: 200px;
+        object-fit: cover;
+        }
+    }
+
+    .InstagramGrid div{
+        position: relative;
+        
+        .GridEffect{
+        background-color: rgba(0, 0, 0, 0.2);
+        width: 180px;
+        height: 180px;
+        display: flex;
+        justify-content: center;
+
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+
+        transition: 0.3s;
+        opacity: 0;
+        }
+
+        span img{ 
+            width: 40px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            position: absolute;
+            top: 40%;
+            left: 40%;
+        }
+    }
+    
+    .InstagramGrid div:hover .GridEffect{
+        opacity: 1;
+    }
+/* RODAPÉ DO SITE */
+
+.rodape{
+    margin-top: 100px;
+    background-color: rgb(31, 31, 31    );
+    padding-bottom: 85px;
+    padding-top: 85px;
+    padding-left: 22%;  /* No inspecionar ele buga, mas no site funciona então é isso ae msm */
+    height: 395px;
+
+    color: white;
+    z-index: 50;
+    h2{
+        font-family: "Poppins", Arial, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 3px;
+        margin-bottom: 40px;
+    }
+
+}
+
+.container{
+    padding-left: 52px;
+    padding-right: 52px;
+    margin-left: 200px;
+    margin-right: 200px;
+    position: relative;
+    
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container-item1{
+    width: 300px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.container-item1 img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.container-item1 section{
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+.container-item2{
+    padding-left: 15px;
+    padding-right: 15px;
+    width: 300px;
+}
+
+.container-item2 li{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, 0.5);
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+
+    span{
+        color: white;
+    }
+}
+
+.Underline01{
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.container-item3{
+    padding-left: 15px;
+    padding-right: 15px;
+    width: 250px;
+}
+
+.container-item3 li{
+    list-style: none;
+}
+
+.container-item3 span{
+    list-style: none;
+    font-size: 14px;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-weight: 400;
+}
+
+.QuestionText2{
+    color: rgba(255, 255, 255, 0.5);   
+    /* Por algum motivo não funciona! Não sei pq */
+}
+
+.QuestionIcon{
+    margin-right: 30px;
+    color: white;
+}
+
+
+.copyright{
+    padding-left: 52px;
+    padding-right: 52px;
+    margin-left: 200px;
+    margin-right: 200px;
+
+    padding-top: 70px;
+    position: relative;
+
+    p{
+        font-size: 14px;
+        font-family: "Montserrat", Arial, sans-serif;
+        color: rgba(255, 255, 255, 0.5);
+    }
+}
